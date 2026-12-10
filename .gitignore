@@ -1,0 +1,17 @@
+
+# Compiled files
+*.o
+*.out
+server
+client
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
